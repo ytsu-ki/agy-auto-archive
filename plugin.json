@@ -1,0 +1,15 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "auto-archive",
+  "displayName": "Auto Archive",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "description": "Rule-based reversible conversation soft-archiver for Google Antigravity with dry-run previews, Legal Hold exemptions, blast-radius guards, and batch undo.",
+  "keywords": [
+    "archive",
+    "conversations",
+    "cleanup",
+    "lifecycle",
+    "rules"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=UTC */30 * * * *",
+    "/bin/sh",
+    "run.sh"
+  ],
+  "restart_policy": "always",
+  "display_name": "Auto Archive Sweeper",
+  "description": "Periodically evaluates soft-archive rules and archives eligible idle conversations with zero LLM token usage."
+}

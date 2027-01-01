@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "dryRun": true,
+  "schedule": {
+    "intervalMinutes": 240
+  },
+  "defaults": {
+    "idleDays": 30,
+    "keepRecent": 5,
+    "maxActive": null,
+    "activityClock": "max_update_or_view",
+    "graceDays": 0,
+    "staleTag": "auto-archive:stale",
+    "includeTags": [],
+    "titlePatterns": []
+  },
+  "exemptions": {
+    "pinned": true,
+    "starred": true,
+    "grouped": true,
+    "unread": false,
+    "tags": [
+      "keep",
+      "no-archive"
+    ],
+    "titlePatterns": [],
+    "conversationIds": [],
+    "projectIds": []
+  },
+  "unarchiveProtection": {
+    "mode": "permanent",
+    "cooldownDays": 14
+  },
+  "safety": {
+    "maxArchivePerRun": 20,
+    "maxArchiveRatio": 0.8,
+    "minChatsForRatioCheck": 5,
+    "requireChildCheck": true,
+    "requireFreshCheck": true,
+    "enrichWithTrajectories": true,
+    "rpcTimeoutMs": 45000,
+    "timeoutBackoffMultiplier": 4,
+    "quarantineDays": 7
+  },
+  "projects": {
+    "outside-of-project": {
+      "idleDays": 7,
+      "keepRecent": 3
+    }
+  },
+  "quickRules": []
+}
